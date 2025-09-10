@@ -348,7 +348,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-- **Your Name** - *Initial work* - [@AhmadAl-Ghalban](https://github.com/AhmadAl-Ghalban)
+- **Ahmad Al-Ghalban** - *Initial work* - [@AhmadAl-Ghalban](https://github.com/AhmadAl-Ghalban)
 
 See the list of [contributors](https://github.com/AhmadAl-Ghalban/service-a/contributors) who participated in this project.
 
