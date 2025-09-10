@@ -130,12 +130,12 @@ The application will be available at:
 
 ## 📡 API Endpoints
 
-### Authentication
+<!-- ### Authentication
 ```http
 POST /api/v1/auth/login      # User login
 POST /api/v1/auth/register   # User registration  
 POST /api/v1/auth/refresh    # Refresh JWT token
-```
+``` -->
 
 ### Users Management
 ```http
@@ -146,14 +146,14 @@ PUT    /api/v1/users/:id     # Update user
 DELETE /api/v1/users/:id     # Delete user
 ```
 
-### Products Management
+<!-- ### Products Management
 ```http
 GET    /api/v1/products      # Get all products
 GET    /api/v1/products/:id  # Get product by ID
 POST   /api/v1/products      # Create product (Auth required)
 PUT    /api/v1/products/:id  # Update product (Auth required)
 DELETE /api/v1/products/:id  # Delete product (Admin only)
-```
+``` -->
 
 ### System Health
 ```http
@@ -210,7 +210,7 @@ This microservice implements several architectural patterns:
 - **Interceptor Pattern** - Cross-cutting concerns (logging, transformation)
 - **Filter Pattern** - Global exception handling
 
-## 🔒 Security Features
+<!-- ## 🔒 Security Features
 
 - ✅ JWT-based authentication
 - ✅ Role-based access control (RBAC)
@@ -218,7 +218,7 @@ This microservice implements several architectural patterns:
 - ✅ Input validation and sanitization
 - ✅ CORS configuration
 - ✅ Security headers (Helmet)
-- ✅ SQL injection prevention
+- ✅ SQL injection prevention -->
 
 ## 🚀 Deployment
 
@@ -348,9 +348,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-- **Your Name** - *Initial work* - [@yourusername](https://github.com/yourusername)
+- **Your Name** - *Initial work* - [@AhmadAl-Ghalban](https://github.com/AhmadAl-Ghalban)
 
-See the list of [contributors](https://github.com/username/service-a/contributors) who participated in this project.
+See the list of [contributors](https://github.com/AhmadAl-Ghalban/service-a/contributors) who participated in this project.
 
 ## 🙏 Acknowledgments
 
@@ -362,7 +362,7 @@ See the list of [contributors](https://github.com/username/service-a/contributor
 
 - 🐛 **Bug Reports**: [GitHub Issues](https://github.com/username/service-a/issues)
 - 💬 **Discussions**: [GitHub Discussions](https://github.com/username/service-a/discussions)
-- 📧 **Email**: support@yourcompany.com
+- 📧 **Email**: ahmadaghalban05@gmail.com
 
 ---
 
